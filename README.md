@@ -58,7 +58,8 @@ DAX · RANKX · Power Query · Data Modelling · KPI Cards ·
 Month-over-Month Analysis · Geographic Map · Drillthrough Navigation ·
 Stakeholder Presentation
 
-🔗 [Live Dashboard](#) | 📄 [View Presentation](#)
+🔗 https://app.powerbi.com/links/Eqgg2hVARZ?ctid=ff0f3e3a-3e53-454f-b2b5-6c68753b8ee4&pbi_source=linkShare 
+📄 https://drive.google.com/file/d/14CVYBLQQmTfp5QmG-xQmaDpLCKUTLDTD/view?usp=sharing
 
 ---
 
