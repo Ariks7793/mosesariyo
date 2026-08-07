@@ -92,7 +92,8 @@ demographics and locations.
 Data Cleaning · SUMIF · COUNTIF · VLOOKUP · Pivot Tables ·
 Pivot Charts · Slicers · Conditional Formatting · Dashboard Design
 
-🔗 [Live Excel File](#) | 📄 [View Presentation](#)
+🔗 https://1drv.ms/x/c/40631b482b301e1b/IQCFIoGgZdkYQqYRhHeXlfGOAfDEHIVdQQlGvSivrVvqw_o?e=tWdwPH 
+
 
 ---
 
